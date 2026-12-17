@@ -53,7 +53,7 @@ example image alone gives the same values for image 1 as the full run.
    iterations) on the maximum projection of the field's brightest HT3D slice ± 2 slices. Cells within
    0.5 µm of the image edge, or sharing ≥ 1.5 µm of border with such cells, are removed.
 2. **Shape filter**: length 5.5–25 µm, width 3–6 µm, solidity ≥ 0.92, length/width ≥ 1.4, and no
-   corner sharper than 120° along the outline (cells cut in two by the segmentation). These filters can be turned Off if prefered.
+   corner sharper than 120° along the outline (cells cut in two by the segmentation). Each limit can be turned off by changing its value at the top of code/bsa_cells.py (for example MIN_LENGTH_UM, MAX_LENGTH_UM = 0, float("inf")).
 3. **Middle line, length, width, volume**: 50 points between the two tips; volume = truncated cones
    between cross-sections + two spherical caps.
 4. **Tilt filter**: height of the cell along its middle line in HT3D (center of the upper half of the
